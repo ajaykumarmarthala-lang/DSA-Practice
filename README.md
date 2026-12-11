@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0178-rank-scores](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0178-rank-scores) |
 | [0183-customers-who-never-order](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0511-game-play-analysis-i) |
