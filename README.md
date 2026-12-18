@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0511-game-play-analysis-i](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0511-game-play-analysis-i) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0584-find-customer-referee](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0584-find-customer-referee) |
+| [0595-big-countries](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0595-big-countries) |
 | [0607-sales-person](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0607-sales-person) |
 | [0610-triangle-judgement](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0610-triangle-judgement) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
