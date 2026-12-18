@@ -39,4 +39,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1204-last-person-to-fit-in-the-bus](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1683-invalid-tweets](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1683-invalid-tweets) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
+| [1757-recyclable-and-low-fat-products](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
