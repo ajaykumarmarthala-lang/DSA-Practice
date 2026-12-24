@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1075-project-employees-i](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1148-article-views-i) |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1204-last-person-to-fit-in-the-bus) |
+| [1251-average-selling-price](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
