@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [3894-traffic-signal-color](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -66,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/3894-traffic-signal-color) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ajaykumarmarthala-lang/DSA-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
